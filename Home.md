@@ -1,6 +1,6 @@
 # DROP
 
-**v7.71**  *26 March 2026*
+**v7.72**  *2 April 2026*
 
 <p align="center"><img src="https://github.com/lakshmiDRIP/DROP/blob/master/DRIP_Logo.gif?raw=true" width="100"></p>
 
